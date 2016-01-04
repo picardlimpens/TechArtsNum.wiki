@@ -13,10 +13,13 @@ color monRouge_fonce = color(252,20, 15);
 
 size(600,600);
 background(255);
+
 // Définition de la variable de côté du carré
+
 int c= min(width/2,height/2);
 
 //l'usage de pushMatrix et PopMatrix permet de retrouver le repère orginel de l'espace de dessin
+
 pushMatrix();
 strokeWeight(1);
 fill(255);
