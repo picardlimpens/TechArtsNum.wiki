@@ -5,16 +5,13 @@
 ***********************************************************************/
 
 size(500,500);
-
 background(0);
-
 smooth();
 
 fill(255,0,0,185);
 stroke(0,0,255);
 
 ellipse(width/4,height/4,width/3,height/3);
-
 println("disque rouge dessiné, coin supérieur gauche");
 
 ellipse(width/2,height/2,width/3,height/3);
