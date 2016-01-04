@@ -1,3 +1,5 @@
+**à envoyer à cecile.picard-limpens@univ-lille3.fr**
+
 Prénom Nom :.....................................................................................................
 
 Parcours: études, (expérience professionnelle)
