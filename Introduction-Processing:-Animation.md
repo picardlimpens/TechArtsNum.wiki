@@ -1,7 +1,9 @@
-`int diam = 10;
+int diam = 10;
+
 float centX, centY;
 
 void setup() { 
+
   size(500, 300);  
   smooth(); 
   background(180); 
@@ -10,11 +12,18 @@ void setup() {
   stroke(0); 
   strokeWeight(5); 
   fill(255, 50);
+
 }
 
+
 void draw() {
+
   if (diam <= 400) {
+
     background(180);
-    ellipse(centX, centY, diam, diam); diam += 10;
+    ellipse(centX, centY, diam, diam); 
+    diam += 10;
+
   }
-}`
+
+}
