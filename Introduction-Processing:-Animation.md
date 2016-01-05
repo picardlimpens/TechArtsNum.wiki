@@ -4,8 +4,8 @@ Animation: un cercle qui grandit
 
 **************************************************************/
 
-int diam = 10; 
- float centX, centY;
+`sss`int diam = 10; 
+float centX, centY;
 
 void setup() { 
 
