@@ -3,6 +3,7 @@ background(255);
 
 /**************************************************
 // Méthode 1: je répète l'appel à la fonction line
+
     line(50,60,50,80);  
     line(60,60,60,80);  
     line(70,60,70,80);  
@@ -17,14 +18,15 @@ background(255);
 
 /**************************************************
 // Méthode 2: je fais appel à une boucle for
-int y = 60;        // position verticale de chaque ligne
-int espace = 10;   // espacement de chaque ligne
-int longueur = 20; // longueur de chaque ligne
+
+    int y = 60;        // position verticale de chaque ligne
+    int espace = 10;   // espacement de chaque ligne
+    int longueur = 20; // longueur de chaque ligne
 
 // On incrémente la postion en x de la valeur 'espace' pour créer une translation
-for (int x = 50; x <= 150; x += espace) { 
-  line(x,y,x,y + longueur);
-}
+    for (int x = 50; x <= 150; x += espace) { 
+      line(x,y,x,y + longueur);
+    }
 
 /**************************************************
 // Methode 3: avec while
