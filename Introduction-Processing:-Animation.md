@@ -1,6 +1,11 @@
-int diam = 10;
+/*************************************************************
 
-float centX, centY;
+Animation: un cercle qui grandit
+
+**************************************************************/
+
+int diam = 10; 
+ float centX, centY;
 
 void setup() { 
 
