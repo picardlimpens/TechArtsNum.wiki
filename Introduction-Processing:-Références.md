@@ -3,8 +3,7 @@ Processing est un langage de programmation et un environnement open source pour 
 # Les ressources sur processing.org
 * Présentation de l’environnement dedéveloppement de Processing: http://processing.org/reference/environment/
 * Tutoriaux pour apprendre à utiliser Processing (en anglais) : http://processing.org/learning/
-* L’explication du langage : http://processing.org/reference/ ;
-* par ailleurs accessible directement dans la console, en sélectionnant une fonction en particulier et en clickant droit : Find in reference. Un wiki est également disponible : http://wiki.processing.org/w/Main_Page
+* L’explication du langage : http://processing.org/reference/, par ailleurs accessible directement dans la console, en sélectionnant une fonction en particulier et en clickant droit : Find in reference. Un wiki est également disponible : http://wiki.processing.org/w/Main_Page
 * Des exemples d’utilisation : http://processing.org/examples/
 * Les Librairies, directement intégrées dans Processing et les contributions à installer : http://processing.org/reference/libraries/
 * Des livres en anglais: http://processing.org/books/
@@ -19,10 +18,14 @@ Floss Manuals 5 est une plateforme de partage et de co-création plurilingue. F
 
 ## Ressources et support technique
 ### En ligne
-* Beaux Arts d’Aix-en-Provence, France : http://www.ecole-art-aix.fr/rubrique81.html Codelab : http://codelab.fr/39
+* Beaux Arts d’Aix-en-Provence, France : http://www.ecole-art-aix.fr/rubrique81.html 
+* Codelab : http://codelab.fr/39
 * Learning Processing : http://www.learningprocessing.com/
-* Arts Numériques : http://arts-numeriques.net/spip.php?article215 CreativeApplications.Net : http://www.creativeapplications.net/category/processing/ Vimeo : http://vimeo.com/tag:processing.org
-* del.icio.us : http://delicious.com/tag/processing Flickr : http://www.flickr.com/groups/processing/
+* Arts Numériques : http://arts-numeriques.net/spip.php?article215 
+* CreativeApplications.Net : http://www.creativeapplications.net/category/processing/ 
+* Vimeo : http://vimeo.com/tag:processing.org
+* del.icio.us : http://delicious.com/tag/processing 
+* Flickr : http://www.flickr.com/groups/processing/
 ### Les livres
 * http://www.learningprocessing.com/
 * http://processing.org/shop/
