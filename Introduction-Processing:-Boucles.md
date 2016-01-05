@@ -1,5 +1,5 @@
-size(200,200);
-background(255);
+    size(200,200);
+    background(255);
 
 /**************************************************
 // Méthode 1: je répète l'appel à la fonction line
@@ -20,10 +20,8 @@ background(255);
 // Méthode 2: je fais appel à une boucle for
 
     int y = 60;        // position verticale de chaque ligne
-    int espace = 10;   // espacement de chaque ligne
+    int espace = 10;   // espacement de chaque ligne, la postion en x est incrémentée de la valeur 'espace'
     int longueur = 20; // longueur de chaque ligne
-
-// On incrémente la postion en x de la valeur 'espace' pour créer une translation
 
     for (int x = 50; x <= 150; x += espace) { 
       line(x,y,x,y + longueur);
@@ -32,8 +30,8 @@ background(255);
 /**************************************************
 // Methode 3: avec while
 
-    int x=50;
+    int x = 50;
     while(x<160) {
       line(x,y,x,y + longueur);
-      x+=espace;
+      x += espace;
     }
