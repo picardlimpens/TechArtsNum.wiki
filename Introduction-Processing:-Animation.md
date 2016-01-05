@@ -23,12 +23,12 @@ void setup() {
 
 void draw() {
 
-  if (diam <= 400) {
+      if (diam <= 400) {
 
-    background(180);
-    ellipse(centX, centY, diam, diam); 
-    diam += 10;
+        background(180);
+        ellipse(centX, centY, diam, diam); 
+        diam += 10;
 
-  }
+      }
 
 }
