@@ -1,7 +1,7 @@
 # Description
 Processing est un langage de programmation et un environnement open source pour les personnes désirant créer des images, des animations et des intéractions. Originellement conçu comme software de prototypage et pour enseigner les bases de la programmation dans un contexte visuel, Processing s’est également étendu en un outil pour générer des travaux finis. Aujourd’hui, de nombreux étudiants, artistes, designers, chercheurs, et passionés utilisent Processing pour apprendre, prototyper, et produire.
 # Les ressources sur processing.org
-* Présentation de l’environnement dedéveloppement de Processing: http://processing.org/reference/environment/
+* Présentation de l’environnement de développement de Processing: http://processing.org/reference/environment/
 * Tutoriaux pour apprendre à utiliser Processing (en anglais) : http://processing.org/learning/
 * L’explication du langage : http://processing.org/reference/, par ailleurs accessible directement dans la console, en sélectionnant une fonction en particulier et en clickant droit : Find in reference. Un wiki est également disponible : http://wiki.processing.org/w/Main_Page
 * Des exemples d’utilisation : http://processing.org/examples/
@@ -26,6 +26,7 @@ Floss Manuals 5 est une plateforme de partage et de co-création plurilingue. F
 * Vimeo : http://vimeo.com/tag:processing.org
 * del.icio.us : http://delicious.com/tag/processing 
 * Flickr : http://www.flickr.com/groups/processing/
+
 ### Les livres
 * http://www.learningprocessing.com/
 * http://processing.org/shop/
