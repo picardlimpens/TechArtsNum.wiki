@@ -4,13 +4,12 @@ Animation: un cercle qui grandit
 
 **************************************************************/
 
-`cc`
 `int diam = 10;` 
-float centX, centY;
+`float centX, centY;`
 
-void setup() { 
+`void setup() { `
 
-  size(500, 300);  
+ ` size(500, 300);  `
   smooth(); 
   background(180); 
   centX = width/2; 
