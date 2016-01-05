@@ -24,6 +24,7 @@ background(255);
     int longueur = 20; // longueur de chaque ligne
 
 // On incrémente la postion en x de la valeur 'espace' pour créer une translation
+
     for (int x = 50; x <= 150; x += espace) { 
       line(x,y,x,y + longueur);
     }
