@@ -14,7 +14,7 @@ Processing est un langage de programmation et un environnement open source pour 
 
 # Autres ressources disponibles
 ## Floss Manuals
-Floss Manuals 5 est une plateforme de partage et de co-création plurilingue. Floss Manuals met à la disposition du grand public et des professionnels une collection de livres en français sur les logiciels, la culture libre et le matériel libre. S’appuyant sur la communauté d’utilisateurs de ces outils, notamment les auteurs, éditeurs, artistes, développeurs de logiciels et acti- vistes, ces livres sont consultables librement en différents formats (pages web, pdf et epub).
+Floss Manuals 5 est une plateforme de partage et de co-création plurilingue. Floss Manuals met à la disposition du grand public et des professionnels une collection de livres en français sur les logiciels, la culture libre et le matériel libre. S’appuyant sur la communauté d’utilisateurs de ces outils, notamment les auteurs, éditeurs, artistes, développeurs de logiciels et activistes, ces livres sont consultables librement en différents formats (pages web, pdf et epub).
 
 ## Ressources et support technique
 ### En ligne
