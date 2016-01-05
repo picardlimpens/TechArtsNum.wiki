@@ -28,6 +28,7 @@ for (int x = 50; x <= 150; x += espace) {
 
 /**************************************************
 // Methode 3: avec while
+
     int x=50;
     while(x<160) {
       line(x,y,x,y + longueur);
