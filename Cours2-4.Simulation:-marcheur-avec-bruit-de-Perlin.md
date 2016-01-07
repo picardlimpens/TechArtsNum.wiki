@@ -22,5 +22,4 @@
       fill(255);
       ellipse(n, height/2, height/5, height/5); // on dessine l'ellipse
   
- 
     }
