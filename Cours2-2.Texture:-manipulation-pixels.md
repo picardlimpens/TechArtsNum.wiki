@@ -1,3 +1,5 @@
+// Exemple d'images: https://www.google.fr/search?q=marilyn+warhol&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiWj_WP7JLKAhVCRxoKHWbiAnwQ_AUIBygB&biw=1440&bih=711
+
     PImage img;
 
     void setup() {
@@ -5,7 +7,6 @@
       background(0);
       smooth();
 
-      // source: https://www.google.fr/search?q=marilyn+warhol&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiWj_WP7JLKAhVCRxoKHWbiAnwQ_AUIBygB&biw=1440&bih=711
       img = loadImage("marilyn.jpg");
       size(img.width*2, img.height);
  
