@@ -12,7 +12,6 @@
         positionx = width/2;
         positiony = height/2;
         
-        
      }
 
      void draw() {
