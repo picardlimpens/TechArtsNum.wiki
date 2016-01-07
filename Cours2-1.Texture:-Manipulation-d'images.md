@@ -1,4 +1,4 @@
-// Source image: https://www.google.fr/search?q=image+wikimedia&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiNpovStpLKAhWGfhoKHak7CZcQ_AUIBygB&biw=1440&bih=711#tbs=sur:f%2Cic:gray&tbm=isch&q=leaves  
+// Exemple d'images: https://www.google.fr/search?q=image+wikimedia&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiNpovStpLKAhWGfhoKHak7CZcQ_AUIBygB&biw=1440&bih=711#tbs=sur:f%2Cic:gray&tbm=isch&q=leaves  
 
     float x, y, r;
     PImage nyt01;
@@ -29,8 +29,8 @@
           popMatrix();
         }
 
-      }
+    }
 
-      void draw() {
+    void draw() {
  
-      }
+    }
