@@ -4,10 +4,9 @@
     void setup(){
       background(0);
       size(500,300);
-      noStroke();  smooth();// pas de trait de contour et pour lisser les contours
+      noStroke();  smooth();// pas de trait de contour; lissage des contours
       frameRate(20); // On ralentit le mouvement pour mieux observer
   
- 
     }
 
     void draw() {
@@ -17,9 +16,9 @@
   
       float n = noise(t); //println(n);
 
-      t += 0.01; //0.1; // un incrément plus important donne des transitions plus abruptes
-      n = map(n,0,1,0,width);
+      t += 0.01; // faire varier l'incrément pour observer les différences dans le mouvement
+      n = map(n,0,1,0,width); // ramener la valeur n à une valeur de position en abscisse
       fill(255);
-      ellipse(n, height/2, height/5, height/5); // on dessine l'ellipse
+      ellipse(n, height/2, height/5, height/5); 
   
     }
