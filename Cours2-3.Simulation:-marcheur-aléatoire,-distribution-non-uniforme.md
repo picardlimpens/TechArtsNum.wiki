@@ -1,7 +1,7 @@
-//On initialise toutes les variables
-int positionx ,positiony, positionx_old, positiony_old, directionx, directiony, taille;
+     //On initialise toutes les variables
+     int positionx ,positiony, positionx_old, positiony_old, directionx, directiony, taille;
 
-void setup(){
+     void setup(){
         background(255); // on donne un fond blanc
         size(500,300); // on choisi la taille du sketcj
         smooth(); // on ameliore le rendu (en option)
@@ -11,9 +11,9 @@ void setup(){
         positionx_old = width/2;
         positiony = height/2;
         positiony_old = height/2;
-}
+     }
 
-void draw(){
+     void draw(){
         // Un fondu pour l'arière plan
         fill(255,3);
         noStroke();
@@ -45,4 +45,4 @@ void draw(){
         stroke(0);
         strokeWeight(2);
         point(positionx, positiony);
-}
+     }
