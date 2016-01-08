@@ -4,7 +4,7 @@
 
      void setup(){
         background(255); // on donne un fond blanc
-        size(500,300); // on choisi la taille du sketcj
+        size(500,300); // on choisi la taille du sketch
         smooth(); // on ameliore le rendu (en option)
 
         // on place notre future ellipse au centre de l'ectan
