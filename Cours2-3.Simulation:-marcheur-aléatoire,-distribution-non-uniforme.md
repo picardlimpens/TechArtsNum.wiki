@@ -1,4 +1,4 @@
-     //On initialise toutes les variables
+     // On définit des variables
      int positionx ,positiony, positionx_old, positiony_old;
      int directionx, directiony, taille;
 
