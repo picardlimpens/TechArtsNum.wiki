@@ -7,7 +7,7 @@
         size(500,300); // on choisi la taille du sketch
         smooth(); // on ameliore le rendu (en option)
 
-        // on place notre future ellipse au centre de l'ectan
+        // on place notre future ellipse au centre de l'ecran
         positionx = width/2;
         positionx_old = width/2;
         positiony = height/2;
