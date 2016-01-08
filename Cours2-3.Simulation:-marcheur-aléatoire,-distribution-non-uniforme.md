@@ -1,5 +1,6 @@
      //On initialise toutes les variables
-     int positionx ,positiony, positionx_old, positiony_old, directionx, directiony, taille;
+     int positionx ,positiony, positionx_old, positiony_old;
+     int directionx, directiony, taille;
 
      void setup(){
         background(255); // on donne un fond blanc
