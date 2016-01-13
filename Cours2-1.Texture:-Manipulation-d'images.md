@@ -6,7 +6,7 @@
 
     void setup() {
 
-        nyt01 = loadImage("4-0-4-0-0-0.jpg");
+        nyt01 = loadImage("monImage.jpg");
         size(600, 600);
         smooth();
         background(255);
