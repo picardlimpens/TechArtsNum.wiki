@@ -1,3 +1,4 @@
+```
 PImage img;
 int dimCellule = 4;                  
 
@@ -35,3 +36,4 @@ void draw() {
     save("ImageEn3DSimple.png");
   }
 }
+```
